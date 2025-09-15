@@ -1,0 +1,108 @@
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header,
+footer {
+  width: 100%;
+  padding: 1rem;
+  background-color: #ca2d64;
+  box-shadow: 0 2px 4px var(--t1);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 1rem;
+}
+
+header button {
+  background-color: #fff;
+}
+
+main.card-container {
+  width: 100%;
+  max-width: 1000px;
+  height: fit-content;
+  padding: 2rem;
+  background-color: var(--c1);
+  box-shadow: 0 2px 4px var(--t1);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  align-items: start;
+  gap: 1rem;
+  overflow-y: auto;
+}
+
+.card {
+  width: 100%;
+  height: 520px;
+  padding: 1rem;
+  background-color: #eda4bd;
+  box-shadow: 0 2px 4px var(--t1);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.75rem;
+}
+
+.card img {
+  width: 100%;
+  max-width: 250px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #f8f8f8;
+}
+
+/* Modal base */
+.modal-overlay{
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 50;
+}
+
+.modal {
+  width: 100%;
+  max-width: 800px;
+  background-color: var(--c1);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.25);
+}
+
+.modal form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.modal input,
+.modal textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.modal textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}
